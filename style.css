@@ -1,0 +1,246 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+.sky img{
+    width: 100vw;
+    height: 450px;
+    position: relative;
+}
+.house img{
+    width: 100vw;
+    top: 0;
+    /* height: 350px; */
+    position: absolute;
+}
+.green {
+    background-color: rgb(88,247,88);
+    width: 100vw;
+    height: 20px;
+    top: 450px;
+    position: fixed;
+}
+.road {
+    width: 100vw;
+    height: 250px;
+    position: fixed;
+    bottom: 327px;
+}
+.road2 {
+    width: 100vw;
+    height: 250px;
+    position: fixed;
+    bottom: 0;
+}
+.greyline {
+    background-color: rgb(49,48,48);
+    width: 100vw;
+    height: 80px;
+    bottom: 250px;
+    position: absolute;
+}
+.streetlight1 {
+    position: absolute;
+    bottom: 280px;
+    left: 460px;
+    height: 170px;
+    width: 135px;
+}
+.streetlight2 {
+    position: absolute;
+    bottom: 280px;
+    left: 930px;
+    height: 170px;
+    width: 135px;
+}
+.streetlight3 {
+    position: absolute;
+    bottom: 280px;
+    right: 320px;
+    height: 170px;
+    width: 135px;
+}
+.streetlight4 {
+    position: absolute;
+    bottom: 0;
+    left: 160px;
+    height: 170px;
+    width: 135px;
+}
+.roadsign1 {
+    position: absolute;
+    bottom: 250px;
+    left: 360px;
+    height: 220px;
+    width: 210px;
+}
+.roadsign2 {
+    position: absolute;
+    bottom: 245px;
+    right: 5px;
+    height: 220px;
+    width: 210px;
+}
+.bird {
+    position: absolute;
+    left: 0px;
+    top: 370px;
+    width: 250px;
+}
+.whitePlane {
+    position: absolute;
+    top: 5px;
+    animation: whitePlane 4s linear 1s infinite reverse;
+    width: 550px;
+}
+@keyframes whitePlane {
+    from {
+        transform: translateX(-600px);
+    }
+    to {
+        transform: translateX(1800px);
+    }
+}
+
+.bluePlane {
+    position: absolute;
+    top: 15px;
+    animation: bluePlane 5s linear 2s infinite reverse;
+    width: 400px;
+}
+@keyframes bluePlane {
+    from {
+        transform: translateX(-600px);
+    }
+    to {
+        transform: translateX(1800px);
+    }
+}
+.FemalePedestrian {
+    position: absolute;
+    top: 300px;
+    animation: FePed 10s linear 1s infinite;
+    width: 200px;
+}
+@keyframes FePed {
+    from {
+        transform: translateX(0px);
+    }
+    to {
+        transform: translateX(1800px);
+    }
+}
+.MalePedestrian {
+    position: absolute;
+    top: 280px;
+    animation: MaPed 10s linear 1s infinite reverse;
+    width: 200px;
+}
+@keyframes MaPed {
+    from {
+        transform: translateX(-600px);
+    }
+    to {
+        transform: translateX(1800px);
+    }
+}
+.cyclist {
+    position: absolute;
+    top: 410px;
+    animation: cyclist 3s linear 1s infinite reverse;
+    width: 200px;
+}
+@keyframes cyclist {
+    from {
+        transform: translateX(-600px);
+    }
+    to {
+        transform: translateX(1800px);
+    }
+}
+.Ytaxi {
+    position: absolute;
+    top: 410px;
+    animation: ytaxi 4s linear 1s infinite reverse;
+    width: 250px;
+}
+@keyframes ytaxi {
+    from {
+        transform: translateX(-600px);
+    }
+    to {
+        transform: translateX(1800px);
+    }
+}
+.WndBtruck {
+    position: absolute;
+    top: 510px;
+    animation: wnbtruck 2s linear 1s infinite reverse;
+    width: 250px;
+}
+@keyframes wnbtruck {
+    from {
+        transform: translateX(-600px);
+    }
+    to {
+        transform: translateX(1800px);
+    }
+}
+.Bcyclist {
+    position: absolute;
+    bottom: 0px;
+    animation: Bcyclist 6s linear 1s infinite;
+    width: 160px;
+}
+@keyframes Bcyclist {
+    from {
+        transform: translateX(0px);
+    }
+    to {
+        transform: translateX(1800px);
+    }
+}
+.Otaxi {
+    position: absolute;
+    bottom: -18px;
+    animation: Otaxi 3s linear 1.5s infinite;
+    width: 250px;
+}
+@keyframes Otaxi {
+    from {
+        transform: translateX(0px);
+    }
+    to {
+        transform: translateX(1800px);
+    }
+}
+.Ytruck {
+    position: absolute;
+    bottom: -60px;
+    animation: Ytruck 4s linear 2.5s infinite;
+    width: 250px;
+}
+@keyframes Ytruck {
+    from {
+        transform: translateX(0px);
+    }
+    to {
+        transform: translateX(1800px);
+    }
+}
+.SportCar {
+    position: absolute;
+    bottom: 130px;
+    animation: sportCar 2s linear 1.5s infinite;
+    width: 250px;
+}
+@keyframes sportCar {
+    from {
+        transform: translateX(0px);
+    }
+    to {
+        transform: translateX(1800px);
+    }
+}
